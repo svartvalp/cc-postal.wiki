@@ -8,16 +8,12 @@
 
 ### Interface DepartureMessageSender
 
-All Known Implementing Classes: DepartureMessageSenderImpl
-
 **Method summary**
 | Modifier and Type | Method | Description |
 | ----------------- | ------ | ----------- |
 | void | sendToTopic​(DepartureDto departureDto, java.lang.String topic)| |
 
 ### Interface DepartureService
-
-All Known Implementing Classes: DepartureServiceImpl
 
 **Method summary**
 | Modifier and Type | Method | Description |
@@ -30,7 +26,6 @@ All Known Implementing Classes: DepartureServiceImpl
 | void	| update​(DepartureDto departureDto)| |
 
 
-
 ## Class summary
 | Class | Description |
 | ----- | ----------- |
@@ -39,8 +34,6 @@ All Known Implementing Classes: DepartureServiceImpl
 | MessageService| |
 
 ### Class DepartureMessageSenderImpl
-
-All Implemented Interfaces: DepartureMessageSender
 
 **Constructor summary**
 | Constructor | Description |
@@ -53,8 +46,6 @@ All Implemented Interfaces: DepartureMessageSender
 | void | sendToTopic​(DepartureDto departureDto, java.lang.String topic)| |
 
 ### Class DepartureServiceImpl
-
-All Implemented Interfaces: DepartureService
 
 **Constructor summary**
 | Constructor | Description |
@@ -89,13 +80,3 @@ All Implemented Interfaces: DepartureService
 
 **Methods inherited from class java.lang.Object**
 > clone, equals, finalize, getClass, hashCode, notify, notifyAll, toString, wait, wait, wait
-
-## Interface Hierarchy
-* com.crashcourse.msdeparture.service.DepartureMessageSender
-* com.crashcourse.msdeparture.service.DepartureService 
-
-## Class Hierarchy
-* java.lang.Object
-   * com.crashcourse.msdeparture.service.DepartureMessageSenderImpl (implements com.crashcourse.msdeparture.service.DepartureMessageSender)
-   * com.crashcourse.msdeparture.service.DepartureServiceImpl (implements com.crashcourse.msdeparture.service.DepartureService)
-   * com.crashcourse.msdeparture.service.MessageService
